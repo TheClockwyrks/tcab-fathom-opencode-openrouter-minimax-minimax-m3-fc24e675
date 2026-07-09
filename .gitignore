@@ -11,5 +11,8 @@ out/
 test-results/
 playwright-report/
 
+# TypeScript build info.
+*.tsbuildinfo
+
 # Logs.
 *.log
